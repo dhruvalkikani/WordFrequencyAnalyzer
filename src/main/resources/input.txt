@@ -1,0 +1,2 @@
+Java, java! Spring; SPRING? spring-boot: boot... JAVA
+This is a test. This test checks word-frequency analyzer: analyzer analyzer.
